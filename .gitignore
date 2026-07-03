@@ -1,0 +1,30 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno (credenciales BD, JWT secret)
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Bases de datos locales
+*.sqlite
+*.sqlite3
+
+# Sistema operativo
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editores
+.vscode/
+.idea/
+
+# Builds / temporales
+dist/
+coverage/
+*.tmp
